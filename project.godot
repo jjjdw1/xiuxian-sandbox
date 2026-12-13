@@ -1,0 +1,27 @@
+; 修仙势力沙盘 —— 上帝视角势力推演沙盒
+; Godot 4.2+ 工程配置
+
+config_version=5
+
+[application]
+
+config/name="修仙势力沙盘"
+config/description="上帝视角修仙势力沙盘推演：15宗门、灵脉秘境、反霸同盟、大帝证道、宗门重生"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.2")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.055, 0.062, 0.082, 1)
